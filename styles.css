@@ -655,7 +655,7 @@ button {
 
 .multiscreen-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -663,6 +663,7 @@ button {
   display: flex;
   flex-direction: column;
   text-align: left;
+  min-width: 0;
   padding: 0.75rem;
   background: var(--bg-paper);
   border: 1.5px solid var(--border-subtle);
@@ -3531,11 +3532,11 @@ button {
   }
 
   .multiscreen-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .demo-stepper {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .timeline-row {
@@ -3569,8 +3570,67 @@ button {
     display: none;
   }
 
+  .container {
+    padding: 0 1rem;
+  }
+
+  .multiscreen-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mini-screen-card {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
   .ec-stage--grid-4 {
     grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    padding: 0.85rem 0.9rem;
+    overflow: visible;
+  }
+
+  .vf-phone-carousel {
+    position: relative;
+    gap: 0;
+  }
+
+  .vf-phone-real {
+    width: 100%;
+    flex: 0 1 320px;
+    min-width: 0;
+    max-width: 320px;
+  }
+
+  .vf-pills {
+    gap: 0.3rem;
+    font-size: 0.64rem;
+  }
+
+  .vf-pills span {
+    padding: 0.22rem 0.45rem;
+    white-space: nowrap;
+  }
+
+  .vf-side-chevron {
+    position: absolute;
+    top: 42px;
+    margin-top: 0;
+    width: 28px;
+    height: 28px;
+    font-size: 0.9rem;
+    z-index: 5;
+  }
+
+  #vf-prev-header {
+    left: -17px;
+  }
+
+  #vf-next-header {
+    right: -17px;
   }
 
   .vfw-shell,
@@ -3581,13 +3641,13 @@ button {
   }
 
   .section {
-    padding: 3.75rem 0;
+    padding: 3.25rem 0;
   }
 
   .flagship-case,
   .project-card,
   .contact-card {
-    padding: 1.5rem;
+    padding: 1.25rem;
   }
 }
 
