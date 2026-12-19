@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tamás Duffek - UX/UI &amp; Product Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Tamás Duffek, Senior UX/UI &amp; Product Designer in Budapest. Nearly two decades designing industrial CNC software, large-scale e-commerce, and digital banking interfaces."
+  />
+
+  <!-- Single crisp font family with full Hungarian (latin-ext) support: Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Minimal Sticky Editorial Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Tamás Duffek Home">
+        <span class="brand-name">Tamás Duffek</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#intro" data-i18n="nav.about">About</a>
+        <a href="#work" data-i18n="nav.work">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="hu" aria-pressed="false">HU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hiring-Manager-Ready Editorial Intro (About Me + Instant Snapshot) -->
+    <section class="intro section" id="intro">
+      <div class="container">
+        <div class="intro-grid">
+          <div>
+            <p class="eyebrow" data-i18n="intro.eyebrow"></p>
+            <h1 class="intro-headline" data-i18n="intro.headline"></h1>
+            <p class="intro-body" data-i18n="intro.body"></p>
+          </div>
+
+          <aside class="intro-snapshot" aria-label="Quick profile snapshot">
+            <dl class="snapshot-list" id="intro-snapshot-list"></dl>
+            <div class="snapshot-links">
+              <a href="mailto:tamas.duffek@gmail.com" class="text-link">tamas.duffek@gmail.com</a>
+              <a href="https://www.linkedin.com/in/tamasduffek/" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn ↗</a>
+              <a href="assets/CV-Tamas-Duffek.pdf" target="_blank" rel="noopener noreferrer" class="text-link" id="intro-cv-btn" data-i18n="sections.downloadCv">CV (PDF)</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-header section-header--simple">
+          <h2 class="section-title" data-i18n="sections.workTitle"></h2>
+        </div>
+
+        <!-- 01 & 02: Enterprise Case Studies (MonX Reporting + Application Connector HMI) -->
+        <div id="enterprise-cases">
+          <!-- Rendered dynamically by js/app.js -->
+        </div>
+
+        <!-- 03: Flagship Interactive Prototype Case Study - SzuperSzaki -->
+        <article class="flagship-case" id="szaki-finder">
+          <div class="case-topbar">
+            <div class="case-index-group">
+              <span class="mono-index">03</span>
+              <span class="pill-accent" data-i18n="sections.flagshipBadge"></span>
+            </div>
+            <a
+              class="text-link"
+              href="https://www.behance.net/gallery/72053535/Specialist-search-engine"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="sections.viewBehance"></span> ↗
+            </a>
+          </div>
+
+          <div class="flagship-intro-grid">
+            <div>
+              <h3 class="case-title" id="flagship-title"></h3>
+              <p class="case-meta-line" id="flagship-meta"></p>
+            </div>
+            <p class="case-lead" id="flagship-overview"></p>
+          </div>
+
+          <!-- Concise Research & Context Strip -->
+          <div class="research-strip-card">
+            <div class="research-meta-strip" id="szaki-research-strip"></div>
+          </div>
+
+          <!-- Multi-Screen Overview -->
+          <div class="multiscreen-block" id="szaki-multiscreen-block">
+            <h4 class="block-subhead" data-i18n="caseStudy.galleryTitle"></h4>
+            <div class="multiscreen-grid" id="szaki-multiscreen-grid">
+              <!-- Rendered dynamically by js/szaki-demo.js -->
+            </div>
+          </div>
+
+          <!-- Interactive SzuperSzaki Prototype + Live UX Rationale -->
+          <div class="demo-stage" id="szaki-demo-anchor">
+            <h4 class="block-subhead" data-i18n="caseStudy.demoTitle"></h4>
+
+            <!-- Step indicator bar -->
+            <div class="demo-stepper" id="szaki-stepper" role="tablist" aria-label="Prototype steps"></div>
+
+            <!-- Split: Interactive Prototype (left) + Synced UX Rationale (right) -->
+            <div class="demo-split">
+              <div class="device-column">
+                <div class="phone-frame phone-frame--szaki" aria-live="polite">
+                  <div class="phone-statusbar phone-statusbar--szaki">
+                    <span class="phone-time">9:41</span>
+                    <span class="phone-notch" aria-hidden="true"></span>
+                    <span class="phone-signal" aria-hidden="true">••• 5G</span>
+                  </div>
+                  <div class="phone-screen phone-screen--szaki" id="szaki-screen">
+                    <!-- Rendered dynamically by js/szaki-demo.js -->
+                  </div>
+                  <div class="phone-home-bar" aria-hidden="true"><span></span></div>
+                </div>
+              </div>
+
+              <aside class="rationale-column" aria-live="polite">
+                <div class="rationale-card" id="szaki-rationale">
+                  <!-- Synced UX design rationale rendered by js/szaki-demo.js -->
+                </div>
+              </aside>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 (and any future projects added in portfolio-data.js) -->
+        <div class="project-list" id="project-list">
+          <!-- Rendered dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & AI Workflow -->
+    <section class="about section" id="experience">
+      <div class="container">
+        <!-- Editorial Experience Timeline -->
+        <div class="timeline-block">
+          <h2 class="section-title" style="margin-bottom:2rem;" data-i18n="sections.timelineTitle"></h2>
+          <div class="timeline-list" id="experience-list">
+            <!-- Rendered dynamically by js/app.js -->
+          </div>
+        </div>
+
+        <!-- AI-Assisted Craft -->
+        <div class="ai-craft-block">
+          <div class="ai-craft-head">
+            <h3 class="subsection-title" data-i18n="sections.aiTitle"></h3>
+            <p class="ai-craft-intro" data-i18n="sections.aiIntro"></p>
+          </div>
+          <div class="ai-pillars-grid" id="ai-pillars-grid">
+            <!-- Rendered dynamically by js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow" data-i18n="sections.contactEyebrow"></p>
+            <h2 class="section-title" data-i18n="sections.contactTitle"></h2>
+            <p class="contact-sub" data-i18n="sections.contactSub"></p>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" id="contact-email-btn" href="mailto:tamas.duffek@gmail.com">
+              tamas.duffek@gmail.com
+            </a>
+            <a href="assets/CV-Tamas-Duffek.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="cv-action-btn">
+              <span id="cv-action-label"></span>
+            </a>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/tamasduffek/" target="_blank" rel="noopener noreferrer" class="text-link">
+              LinkedIn ↗
+            </a>
+            <a href="https://www.behance.net/tamasduffek" target="_blank" rel="noopener noreferrer" class="text-link">
+              Behance ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© <span id="footer-year"></span> Tamás Duffek</span>
+      <span class="footer-colophon" data-i18n="sections.colophon"></span>
+    </div>
+  </footer>
+
+  <!-- Accessible Image Lightbox for Enterprise UI Screens -->
+  <div class="lightbox" id="ui-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span class="lightbox-caption" id="lightbox-caption"></span>
+        <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Close preview" data-lightbox-close></button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (no build tool required, works directly on GitHub Pages) -->
+  <script src="js/icons.js"></script>
+  <script src="data/portfolio-data.js"></script>
+  <script src="js/szaki-demo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
