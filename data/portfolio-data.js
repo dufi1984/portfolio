@@ -10,7 +10,7 @@ window.PORTFOLIO_DATA = {
     email: "tamas.duffek@gmail.com",
     linkedinUrl: "https://www.linkedin.com/in/tamasduffek/",
     behanceUrl: "https://www.behance.net/tamasduffek",
-    cvUrl: "assets/CV-Tamas-Duffek.pdf"
+    cvUrl: "assets/cv_tamas-duffek.pdf"
   },
 
   ui: {
